@@ -14,5 +14,5 @@
 
 
 
-\[YOLO26インスタンスセグメンテーション]()
+\[YOLO26インスタンスセグメンテーション](https://stsegment-gyy7n4uttfcdqdbb5t82pq.streamlit.app/)
 
